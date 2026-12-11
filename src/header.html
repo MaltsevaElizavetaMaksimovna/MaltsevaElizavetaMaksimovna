@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:U;src:url(../avito-design/fonts/Unbounded.ttf)}
+@font-face{font-family:M;src:url(../avito-design/fonts/Manrope.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1280px;height:440px;overflow:hidden;background:#3d2030;position:relative;font-family:M}
+.glow{position:absolute;width:700px;height:700px;right:-120px;top:-180px;background:radial-gradient(circle,#6b3550 0%,rgba(61,32,48,0) 65%)}
+.grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay}
+.l{position:absolute;left:64px;top:56px;color:#f6f0e9}
+.mono{font-family:U;font-weight:700;font-size:26px;letter-spacing:-.5px}
+.mono b{color:#cce650}
+.loc{position:absolute;left:90px;top:6px;font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.7;white-space:nowrap}
+h1{font-family:U;font-weight:800;font-size:64px;line-height:.98;letter-spacing:-2px;margin-top:70px;text-transform:uppercase}
+h1 i{font-style:normal;color:#cce650}
+.sub{margin-top:26px;font-size:21px;color:#f6f0e9;opacity:.9}
+.sub b{color:#cce650;font-weight:700}
+.shot{position:absolute;border-radius:10px;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08);overflow:hidden}
+.s1{width:470px;height:294px;right:120px;top:70px;transform:rotate(-4deg)}
+.s2{width:300px;height:188px;right:40px;top:226px;transform:rotate(5deg)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+</style></head><body>
+<div class="glow"></div>
+<svg class="grain" width="1280" height="440"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div class="shot s1"><img src="assets/egym.jpg"></div>
+<div class="shot s2"><img src="assets/arkanoid.jpg" style="object-position:center"></div>
+<div class="l">
+ <div class="mono">ЕМ<b>.</b><span class="loc">Новосибирск · удалённо</span></div>
+ <h1>Елизавета<br>Мальцева<i>.</i></h1>
+ <div class="sub">Дизайн и разработка <b>сайтов</b></div>
+</div>
+</body></html>
