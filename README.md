@@ -10,32 +10,10 @@
 
 <br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/icons/layout.svg" width="24"><br>
-<b>Лендинги и сайты-визитки</b><br>
-От структуры и текстов до запуска в интернете
-</td>
-<td width="50%" valign="top">
-<img src="assets/icons/pen.svg" width="24"><br>
-<b>Дизайн в Figma</b><br>
-Макеты для компьютера и телефона, готовые к вёрстке
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="assets/icons/image.svg" width="24"><br>
-<b>Графика для бизнеса</b><br>
-Баннеры, карточки для Wildberries и Ozon, визитки
-</td>
-<td width="50%" valign="top">
-<img src="assets/icons/bot.svg" width="24"><br>
-<b>Telegram-боты</b><br>
-Заявки, запись, рассылки клиентам
-</td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/services-dark.svg">
+  <img src="assets/services-light.svg" alt="Лендинги и сайты-визитки · Дизайн в Figma · Графика для бизнеса · Telegram-боты" width="100%">
+</picture>
 
 <br>
 
