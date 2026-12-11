@@ -68,7 +68,12 @@ JavaScript и Canvas без библиотек, свой интерфейс, с�
 
 ## Инструменты
 
-Figma &nbsp;·&nbsp; HTML и CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Git
+<b>Дизайн</b> &nbsp; Figma<br>
+<b>Фронтенд</b> &nbsp; HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; Bootstrap &nbsp;·&nbsp; Vue &nbsp;·&nbsp; EJS<br>
+<b>Бэкенд</b> &nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; Node.js<br>
+<b>Запуск</b> &nbsp; Docker &nbsp;·&nbsp; Git &nbsp;·&nbsp; GitHub Pages
+
+И многое другое: если у проекта уже есть свой стек или нужен конкретный инструмент – подстроюсь под задачу.
 
 <br>
 
